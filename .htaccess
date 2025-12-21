@@ -1,0 +1,12 @@
+# Auto-redirect and set default page
+
+RewriteEngine On
+
+# Redirect old index.php to home.php
+RewriteRule ^index\.php$ home.php [R=301,L]
+
+# Set home.php as directory index (default page)
+DirectoryIndex home.php
+
+# Prevent directory listing
+Options -Indexes
