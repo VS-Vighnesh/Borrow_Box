@@ -66,26 +66,6 @@
             font-size: 1.5rem;
             box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
             transition: all 0.3s ease;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .logo-icon::before {
-            content: '🔨';
-            position: absolute;
-            font-size: 1.2rem;
-            transform: rotate(-20deg);
-            left: 5px;
-            top: 5px;
-        }
-
-        .logo-icon::after {
-            content: '🔧';
-            position: absolute;
-            font-size: 1.2rem;
-            transform: rotate(20deg);
-            right: 5px;
-            bottom: 5px;
         }
 
         .logo:hover .logo-icon {
@@ -93,47 +73,14 @@
             background: linear-gradient(135deg, #f093fb, #667eea);
         }
 
-        .logo:hover .logo-icon::before {
-            animation: swing 0.5s ease;
-        }
-
-        .logo:hover .logo-icon::after {
-            animation: swing 0.5s ease 0.1s;
-        }
-
-        @keyframes swing {
-            0%, 100% { transform: rotate(-20deg); }
-            50% { transform: rotate(20deg); }
-        }
-
         .logo-text {
-            font-family: 'Impact', 'Arial Black', sans-serif;
+            font-family: 'Arial Black', sans-serif;
             background: linear-gradient(135deg, #667eea, #764ba2, #f093fb);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             font-size: 1.8rem;
-            letter-spacing: 2px;
+            letter-spacing: 1px;
             font-weight: 900;
-            text-transform: uppercase;
-            position: relative;
-        }
-
-        .logo-text::before {
-            content: '⚒️';
-            position: absolute;
-            left: -25px;
-            top: -5px;
-            font-size: 1rem;
-            opacity: 0.7;
-        }
-
-        .logo-text::after {
-            content: '🛠️';
-            position: absolute;
-            right: -25px;
-            top: -5px;
-            font-size: 1rem;
-            opacity: 0.7;
         }
 
         .nav-links {
@@ -194,7 +141,6 @@
             background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
         }
 
-        /* Decorative images in hero */
         .hero-image-left {
             position: absolute;
             left: 5%;
@@ -223,36 +169,6 @@
             z-index: 0;
         }
 
-        .hero-image-center-top {
-            position: absolute;
-            top: 10%;
-            left: 15%;
-            width: 180px;
-            height: 180px;
-            background: url('https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=400') center/cover;
-            border-radius: 50%;
-            box-shadow: 0 20px 60px rgba(102, 126, 234, 0.4);
-            animation: float 7s ease-in-out infinite;
-            border: 3px solid rgba(255, 255, 255, 0.15);
-            z-index: 0;
-            opacity: 0.8;
-        }
-
-        .hero-image-center-bottom {
-            position: absolute;
-            bottom: 15%;
-            right: 15%;
-            width: 160px;
-            height: 160px;
-            background: url('https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400') center/cover;
-            border-radius: 20px;
-            box-shadow: 0 15px 50px rgba(240, 147, 251, 0.4);
-            animation: float 9s ease-in-out infinite reverse;
-            border: 3px solid rgba(255, 255, 255, 0.15);
-            z-index: 0;
-            transform: rotate(15deg);
-        }
-
         .hero::before {
             content: '';
             position: absolute;
@@ -263,18 +179,6 @@
             top: -400px;
             right: -200px;
             animation: float 8s ease-in-out infinite;
-        }
-
-        .hero::after {
-            content: '';
-            position: absolute;
-            width: 600px;
-            height: 600px;
-            background: radial-gradient(circle, rgba(240, 147, 251, 0.1), transparent);
-            border-radius: 50%;
-            bottom: -300px;
-            left: -200px;
-            animation: float 10s ease-in-out infinite reverse;
         }
 
         @keyframes float {
@@ -300,7 +204,7 @@
             margin-bottom: 1.5rem;
             line-height: 1.1;
             animation: fadeInUp 1s ease;
-            font-family: 'Brush Script MT', 'Segoe Script', 'Lucida Handwriting', cursive;
+            font-family: 'Arial Black', sans-serif;
             letter-spacing: 2px;
         }
 
@@ -346,23 +250,6 @@
             text-decoration: none;
             display: inline-block;
             box-shadow: 0 15px 35px rgba(102, 126, 234, 0.4);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .primary-btn::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: -100%;
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
-            transition: left 0.5s;
-        }
-
-        .primary-btn:hover::before {
-            left: 100%;
         }
 
         .primary-btn:hover {
@@ -440,34 +327,6 @@
         .features {
             padding: 6rem 5%;
             background: linear-gradient(180deg, rgba(26, 26, 46, 0.5), rgba(15, 52, 96, 0.3));
-            position: relative;
-        }
-
-        /* Background decorative images */
-        .features::before {
-            content: '';
-            position: absolute;
-            top: 10%;
-            right: 5%;
-            width: 300px;
-            height: 300px;
-            background: url('https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400') center/cover;
-            border-radius: 50%;
-            opacity: 0.1;
-            filter: blur(3px);
-        }
-
-        .features::after {
-            content: '';
-            position: absolute;
-            bottom: 10%;
-            left: 5%;
-            width: 250px;
-            height: 250px;
-            background: url('https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=400') center/cover;
-            border-radius: 50%;
-            opacity: 0.1;
-            filter: blur(3px);
         }
 
         .section-header {
@@ -502,24 +361,6 @@
             border-radius: 25px;
             border: 1px solid rgba(255, 255, 255, 0.1);
             transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .feature-card::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(240, 147, 251, 0.1));
-            opacity: 0;
-            transition: opacity 0.5s ease;
-        }
-
-        .feature-card:hover::before {
-            opacity: 1;
         }
 
         .feature-card:hover {
@@ -531,12 +372,6 @@
         .feature-icon {
             font-size: 4rem;
             margin-bottom: 1.5rem;
-            display: inline-block;
-            transition: transform 0.5s ease;
-        }
-
-        .feature-card:hover .feature-icon {
-            transform: scale(1.1) rotate(5deg);
         }
 
         .feature-card h3 {
@@ -552,32 +387,120 @@
             font-size: 1.05rem;
         }
 
+        /* Tools Section */
+        .tools-showcase {
+            padding: 5rem 5%;
+            background: linear-gradient(135deg, rgba(26, 26, 46, 0.8), rgba(15, 52, 96, 0.8));
+        }
+
+        .tools-showcase h2 {
+            text-align: center;
+            font-size: clamp(2.5rem, 5vw, 3.5rem);
+            color: white;
+            margin-bottom: 1rem;
+            font-weight: 900;
+        }
+
+        .tools-showcase p {
+            text-align: center;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 1.2rem;
+            margin-bottom: 4rem;
+        }
+
+        .tools-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+        }
+
+        .tool-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 1.5rem;
+            text-align: center;
+            transition: all 0.4s ease;
+        }
+
+        .tool-card:hover {
+            transform: translateY(-15px) scale(1.05);
+            box-shadow: 0 25px 50px rgba(102, 126, 234, 0.4);
+            border-color: rgba(102, 126, 234, 0.6);
+        }
+
+        .tool-image {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-bottom: 1rem;
+        }
+
+        .tool-name {
+            color: white;
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .tool-category {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.9rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .tool-price {
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-weight: 700;
+            display: inline-block;
+        }
+
+        /* About Section */
+        .about-section {
+            padding: 6rem 5%;
+            background: linear-gradient(135deg, rgba(15, 52, 96, 0.8), rgba(26, 26, 46, 0.8));
+        }
+
+        .about-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .about-content h2 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 900;
+            color: white;
+            margin-bottom: 2rem;
+        }
+
+        .about-content p {
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
         /* CTA Section */
         .cta-section {
             padding: 6rem 5%;
             background: linear-gradient(135deg, var(--primary), var(--secondary));
-            position: relative;
-            overflow: hidden;
-        }
-
-        .cta-section::before {
-            content: '';
-            position: absolute;
-            width: 500px;
-            height: 500px;
-            background: rgba(255, 255, 255, 0.1);
-            border-radius: 50%;
-            top: -250px;
-            right: -100px;
-            animation: float 7s ease-in-out infinite;
         }
 
         .cta-content {
             max-width: 800px;
             margin: 0 auto;
             text-align: center;
-            position: relative;
-            z-index: 1;
         }
 
         .cta-content h2 {
@@ -623,54 +546,6 @@
             color: white;
         }
 
-        /* Scroll Indicator */
-        .scroll-indicator {
-            position: absolute;
-            bottom: 50px;
-            left: 50%;
-            transform: translateX(-50%);
-            animation: bounce 2s infinite;
-        }
-
-        @keyframes bounce {
-            0%, 20%, 50%, 80%, 100% {
-                transform: translateX(-50%) translateY(0);
-            }
-            40% {
-                transform: translateX(-50%) translateY(-15px);
-            }
-            60% {
-                transform: translateX(-50%) translateY(-7px);
-            }
-        }
-
-        .mouse {
-            width: 30px;
-            height: 50px;
-            border: 2px solid rgba(255, 255, 255, 0.5);
-            border-radius: 50px;
-            position: relative;
-        }
-
-        .mouse::before {
-            content: '';
-            width: 6px;
-            height: 10px;
-            background: white;
-            border-radius: 50%;
-            position: absolute;
-            top: 10px;
-            left: 50%;
-            transform: translateX(-50%);
-            animation: scroll 2s infinite;
-        }
-
-        @keyframes scroll {
-            0% { opacity: 1; top: 10px; }
-            100% { opacity: 0; top: 30px; }
-        }
-
-        /* Responsive */
         @media (max-width: 768px) {
             .nav-links {
                 display: none;
@@ -685,137 +560,9 @@
                 align-items: center;
             }
 
-            .primary-btn, .secondary-btn {
-                width: 100%;
-                max-width: 300px;
-            }
-
-            .hero-image-left, .hero-image-right, 
-            .hero-image-center-top, .hero-image-center-bottom {
-                display: none;
-            }
-
-            .features::before, .features::after {
-                display: none;
-            }
-
-            .tools-showcase {
+            .tools-grid {
                 grid-template-columns: repeat(2, 1fr);
             }
-
-            .logo-text::before, .logo-text::after {
-                display: none;
-            }
-        }
-
-        /* Glassmorphism card */
-        .glass {
-            background: rgba(255, 255, 255, 0.05);
-            backdrop-filter: blur(20px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-
-        /* Tools Showcase Section */
-        .tools-showcase {
-            padding: 5rem 5%;
-            background: linear-gradient(135deg, rgba(26, 26, 46, 0.8), rgba(15, 52, 96, 0.8));
-            position: relative;
-            overflow: hidden;
-        }
-
-        .tools-showcase h2 {
-            text-align: center;
-            font-size: clamp(2.5rem, 5vw, 3.5rem);
-            color: white;
-            margin-bottom: 1rem;
-            font-weight: 900;
-        }
-
-        .tools-showcase p {
-            text-align: center;
-            color: rgba(255, 255, 255, 0.7);
-            font-size: 1.2rem;
-            margin-bottom: 4rem;
-        }
-
-        .tools-grid {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 2rem;
-        }
-
-        .tool-card {
-            background: rgba(255, 255, 255, 0.05);
-            backdrop-filter: blur(20px);
-            border: 2px solid rgba(255, 255, 255, 0.1);
-            border-radius: 20px;
-            padding: 1.5rem;
-            text-align: center;
-            transition: all 0.4s ease;
-            cursor: pointer;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .tool-card::before {
-            content: '';
-            position: absolute;
-            top: -50%;
-            left: -50%;
-            width: 200%;
-            height: 200%;
-            background: linear-gradient(45deg, transparent, rgba(102, 126, 234, 0.1), transparent);
-            transform: rotate(45deg);
-            transition: all 0.6s ease;
-        }
-
-        .tool-card:hover::before {
-            left: 100%;
-        }
-
-        .tool-card:hover {
-            transform: translateY(-15px) scale(1.05);
-            box-shadow: 0 25px 50px rgba(102, 126, 234, 0.4);
-            border-color: rgba(102, 126, 234, 0.6);
-            background: rgba(102, 126, 234, 0.1);
-        }
-
-        .tool-image {
-            width: 100%;
-            height: 180px;
-            object-fit: cover;
-            border-radius: 15px;
-            margin-bottom: 1rem;
-            transition: all 0.4s ease;
-        }
-
-        .tool-card:hover .tool-image {
-            transform: scale(1.1);
-        }
-
-        .tool-name {
-            color: white;
-            font-size: 1.1rem;
-            font-weight: 700;
-            margin-bottom: 0.5rem;
-        }
-
-        .tool-category {
-            color: rgba(255, 255, 255, 0.6);
-            font-size: 0.9rem;
-            margin-bottom: 0.75rem;
-        }
-
-        .tool-price {
-            background: linear-gradient(135deg, var(--primary), var(--accent));
-            color: white;
-            padding: 0.5rem 1rem;
-            border-radius: 20px;
-            font-weight: 700;
-            display: inline-block;
-            font-size: 0.95rem;
         }
     </style>
 </head>
@@ -823,7 +570,7 @@
     <!-- Navigation -->
     <nav id="navbar">
         <a href="home.php" class="logo">
-            <div class="logo-icon"></div>
+            <div class="logo-icon">🛠️</div>
             <span class="logo-text">BorrowBox</span>
         </a>
         <div class="nav-links">
@@ -838,8 +585,6 @@
     <section class="hero">
         <div class="hero-image-left"></div>
         <div class="hero-image-right"></div>
-        <div class="hero-image-center-top"></div>
-        <div class="hero-image-center-bottom"></div>
         <div class="hero-content">
             <h1>Share Tools.<br>Build Communities.</h1>
             <p>Access professional tools and equipment without the cost of ownership. Join the community-powered tool lending revolution.</p>
@@ -847,9 +592,6 @@
                 <a href="auth/register.php" class="primary-btn">Start Borrowing Free</a>
                 <a href="auth/login.php" class="secondary-btn">Sign In</a>
             </div>
-        </div>
-        <div class="scroll-indicator">
-            <div class="mouse"></div>
         </div>
     </section>
 
@@ -885,32 +627,32 @@
             <div class="feature-card">
                 <div class="feature-icon">🔍</div>
                 <h3>Smart Search</h3>
-                <p>Find the perfect tool instantly with intelligent search and advanced filters tailored to your project needs.</p>
+                <p>Find the perfect tool instantly with intelligent search and advanced filters.</p>
             </div>
             <div class="feature-card">
                 <div class="feature-icon">📅</div>
                 <h3>Flexible Booking</h3>
-                <p>Reserve tools on your schedule. Daily, weekly, or monthly rentals with real-time availability updates.</p>
+                <p>Reserve tools on your schedule with real-time availability updates.</p>
             </div>
             <div class="feature-card">
                 <div class="feature-icon">💰</div>
                 <h3>Save Big</h3>
-                <p>Access professional-grade equipment at a fraction of the purchase cost. Why buy when you can borrow?</p>
+                <p>Access professional-grade equipment at a fraction of the purchase cost.</p>
             </div>
             <div class="feature-card">
                 <div class="feature-icon">⭐</div>
                 <h3>Quality Assured</h3>
-                <p>Every tool is verified and maintained. Read authentic reviews from community members.</p>
+                <p>Every tool is verified and maintained with authentic reviews.</p>
             </div>
             <div class="feature-card">
                 <div class="feature-icon">🚀</div>
                 <h3>Instant Approval</h3>
-                <p>Lightning-fast approval process gets you working on your project without delays.</p>
+                <p>Lightning-fast approval process gets you working without delays.</p>
             </div>
             <div class="feature-card">
                 <div class="feature-icon">🔒</div>
                 <h3>Secure Platform</h3>
-                <p>Your data is protected. Track rentals, manage returns, and communicate safely all in one place.</p>
+                <p>Your data is protected with safe tracking and communication.</p>
             </div>
         </div>
     </section>
@@ -944,30 +686,16 @@
                 <div class="tool-category">Power Tools</div>
                 <div class="tool-price">₹60/day</div>
             </div>
-            <div class="tool-card">
-                <img src="https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=400" alt="Angle Grinder" class="tool-image">
-                <div class="tool-name">Angle Grinder</div>
-                <div class="tool-category">Grinding Tools</div>
-                <div class="tool-price">₹55/day</div>
-            </div>
-            <div class="tool-card">
-                <img src="https://images.unsplash.com/photo-1588783948922-ac266ecce091?w=400" alt="Sander" class="tool-image">
-                <div class="tool-name">Orbital Sander</div>
-                <div class="tool-category">Finishing Tools</div>
-                <div class="tool-price">₹45/day</div>
-            </div>
-            <div class="tool-card">
-                <img src="https://images.unsplash.com/photo-1599029909331-8a11a9dbf66e?w=400" alt="Ladder" class="tool-image">
-                <div class="tool-name">Extension Ladder</div>
-                <div class="tool-category">Access Equipment</div>
-                <div class="tool-price">₹35/day</div>
-            </div>
-            <div class="tool-card">
-                <img src="https://images.unsplash.com/photo-1513828583688-c52646db42da?w=400" alt="Jigsaw" class="tool-image">
-                <div class="tool-name">Jigsaw Pro</div>
-                <div class="tool-category">Cutting Tools</div>
-                <div class="tool-price">₹65/day</div>
-            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="about-content">
+            <h2>About BorrowBox</h2>
+            <p>BorrowBox is a community-driven platform that connects people who need tools with those who have them. We believe in the power of sharing to build stronger communities and reduce waste.</p>
+            <p>Founded in 2024, our mission is to make professional-grade tools accessible to everyone, whether you're a DIY enthusiast, a professional contractor, or someone who just needs a tool for a one-time project.</p>
+            <p>Join thousands of members who are already saving money, reducing clutter, and building connections through our platform.</p>
         </div>
     </section>
 
@@ -1005,7 +733,7 @@
             }
         });
 
-        // Smooth scrolling
+        // Smooth scrolling for navigation links
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
                 e.preventDefault();
@@ -1017,31 +745,6 @@
                     });
                 }
             });
-        });
-
-        // Intersection Observer for animations
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -100px 0px'
-        };
-
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach((entry, index) => {
-                if (entry.isIntersecting) {
-                    setTimeout(() => {
-                        entry.target.style.opacity = '1';
-                        entry.target.style.transform = 'translateY(0)';
-                    }, index * 100);
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, observerOptions);
-
-        document.querySelectorAll('.feature-card, .stat-card').forEach(el => {
-            el.style.opacity = '0';
-            el.style.transform = 'translateY(30px)';
-            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-            observer.observe(el);
         });
     </script>
 </body>
