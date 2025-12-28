@@ -589,7 +589,7 @@
             <h1>Share Tools.<br>Build Communities.</h1>
             <p>Access professional tools and equipment without the cost of ownership. Join the community-powered tool lending revolution.</p>
             <div class="hero-buttons">
-                <a href="auth/register.php" class="primary-btn">Start Borrowing Free</a>
+                <a href="auth/register.php" class="primary-btn">Start Borrowing</a>
                 <a href="auth/login.php" class="secondary-btn">Sign In</a>
             </div>
         </div>
